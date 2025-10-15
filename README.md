@@ -73,10 +73,6 @@ A real-time age and gender detection application using deep learning and compute
    npm run dev
    ```
 
-4. **Access the application**
-   - Frontend: http://localhost:5173
-   - Backend API: http://localhost:5000
-
 ## 📱 How to Use
 
 1. **Start both servers** (backend and frontend)
@@ -194,18 +190,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **React Three Fiber** for 3D graphics
 - **Tailwind CSS** for styling
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-
-1. Check the [Issues](https://github.com/yourusername/ai-age-gender-detection/issues) page
-2. Create a new issue with detailed information
-3. Include system information and error messages
-
 ## 🌟 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=yourusername/ai-age-gender-detection&type=Date)](https://star-history.com/#yourusername/ai-age-gender-detection&Date)
 
 ---
 
-**Made with ❤️ using Deep Learning and Computer Vision**
+
